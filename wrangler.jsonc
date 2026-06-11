@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "worldtrip-guide",
+  "main": ".open-next/worker.js",
+    "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "worldtrip-guide-db",
+      "database_id": "f1d6f25b-b339-4a2b-840e-c87fafb814f2",
+      "migrations_dir": "./migrations",
+      "remote": true
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "CACHE",
+      "id": "36fb4188f06b435a98c50771f96eee93",
+      "remote": true
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "worldtrip-guide-media",
+	"remote": true
+
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

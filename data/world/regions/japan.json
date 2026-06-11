@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Banteay Meanchey",
+    "slug": "banteay-meanchey",
+    "type": "province"
+  },
+  {
+    "name": "Kyoto",
+    "slug": "kyoto",
+    "type": "prefecture"
+  },
+  {
+    "name": "Osaka",
+    "slug": "osaka",
+    "type": "prefecture"
+  },
+  {
+    "name": "Hokkaido",
+    "slug": "hokkaido",
+    "type": "prefecture"
+  },
+  {
+    "name": "Okinawa",
+    "slug": "okinawa",
+    "type": "prefecture"
+  },
+  {
+    "name": "Fukuoka",
+    "slug": "fukuoka",
+    "type": "prefecture"
+  }
+]

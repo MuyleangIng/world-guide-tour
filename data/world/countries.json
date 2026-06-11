@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Cambodia",
+    "slug": "cambodia",
+    "code": "KH"
+  },
+  {
+    "name": "South Korea",
+    "slug": "south-korea",
+    "code": "KR"
+  },
+  {
+    "name": "Japan",
+    "slug": "japan",
+    "code": "JP"
+  }
+]

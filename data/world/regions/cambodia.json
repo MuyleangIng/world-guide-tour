@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Banteay Meanchey",
+    "slug": "banteay-meanchey",
+    "type": "province"
+  },
+  {
+    "name": "Battambang",
+    "slug": "battambang",
+    "type": "province"
+  },
+  {
+    "name": "Kampong Cham",
+    "slug": "kampong-cham",
+    "type": "province"
+  },
+  {
+    "name": "Kampong Chhnang",
+    "slug": "kampong-chhnang",
+    "type": "province"
+  },
+  {
+    "name": "Kampong Speu",
+    "slug": "kampong-speu",
+    "type": "province"
+  },
+  {
+    "name": "Kampong Thom",
+    "slug": "kampong-thom",
+    "type": "province"
+  },
+  {
+    "name": "Kampot",
+    "slug": "kampot",
+    "type": "province"
+  },
+  {
+    "name": "Kandal",
+    "slug": "kandal",
+    "type": "province"
+  },
+  {
+    "name": "Kep",
+    "slug": "kep",
+    "type": "province"
+  },
+  {
+    "name": "Koh Kong",
+    "slug": "koh-kong",
+    "type": "province"
+  },
+  {
+    "name": "Kratie",
+    "slug": "kratie",
+    "type": "province"
+  },
+  {
+    "name": "Mondulkiri",
+    "slug": "mondulkiri",
+    "type": "province"
+  },
+  {
+    "name": "Oddar Meanchey",
+    "slug": "oddar-meanchey",
+    "type": "province"
+  },
+  {
+    "name": "Pailin",
+    "slug": "pailin",
+    "type": "province"
+  },
+  {
+    "name": "Phnom Penh",
+    "slug": "phnom-penh",
+    "type": "autonomous municipality"
+  },
+  {
+    "name": "Preah Sihanouk",
+    "slug": "preah-sihanouk",
+    "type": "province"
+  },
+  {
+    "name": "Preah Vihear",
+    "slug": "preah-vihear",
+    "type": "province"
+  },
+  {
+    "name": "Pursat",
+    "slug": "pursat",
+    "type": "province"
+  },
+  {
+    "name": "Prey Veng",
+    "slug": "prey-veng",
+    "type": "province"
+  },
+  {
+    "name": "Ratanakiri",
+    "slug": "ratanakiri",
+    "type": "province"
+  },
+  {
+    "name": "Siem Reap",
+    "slug": "siem-reap",
+    "type": "province"
+  },
+  {
+    "name": "Stung Treng",
+    "slug": "stung-treng",
+    "type": "province"
+  },
+  {
+    "name": "Svay Rieng",
+    "slug": "svay-rieng",
+    "type": "province"
+  },
+  {
+    "name": "Takeo",
+    "slug": "takeo",
+    "type": "province"
+  },
+  {
+    "name": "Tboung Khmum",
+    "slug": "tboung-khmum",
+    "type": "province"
+  }
+]

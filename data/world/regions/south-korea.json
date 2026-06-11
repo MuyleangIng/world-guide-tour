@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Banteay Meanchey",
+    "slug": "banteay-meanchey",
+    "type": "province"
+  },
+  {
+    "name": "Busan",
+    "slug": "busan",
+    "type": "metropolitan city"
+  },
+  {
+    "name": "Incheon",
+    "slug": "incheon",
+    "type": "metropolitan city"
+  },
+  {
+    "name": "Jeju",
+    "slug": "jeju",
+    "type": "special self-governing province"
+  },
+  {
+    "name": "Gyeonggi-do",
+    "slug": "gyeonggi-do",
+    "type": "province"
+  },
+  {
+    "name": "Gangwon-do",
+    "slug": "gangwon-do",
+    "type": "province"
+  }
+]
